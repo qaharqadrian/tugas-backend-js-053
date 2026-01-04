@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Qahar Qadrian</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Portofolio Qahar Qadrian</h1>
+        <nav>
+            <ul>
+                <li><a href="#tentang">Tentang Saya</a></li>
+                <li><a href="#keahlian">Keahlian</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle-btn">Mode Gelap (Dark Mode)</button>
+    </header>
+
+    <main>
+        <section id="tentang">
+            <h2>Tentang Saya</h2>
+            <p id="greeting-text">Selamat datang di portofolio saya!</p>
+            <button id="greet-btn">Sapa Saya</button>
+
+            <p>Nama saya Qahar Qadrian, umur 20 tahun. Saya seorang mahasiswa dari Universitas Muhammadiyah Bone, Prodi Teknologi Pendidikan.</p>
+
+            <aside>
+                <h3>Sosial Media</h3>
+                <p>Kunjungi <a href="https://www.instagram.com/qahar_qdrn23/" target="_blank">Instagram Saya</a></p>
+            </aside>
+        </section>
+
+        <section id="keahlian">
+            <h2>Keahlian</h2>
+            <div class="articles-wrapper">
+                <article>
+                    <h3>Mengoprasikan Komputer</h3>
+                    <p>Mampu mengoprasikan komputer dengan cukup baik meskipun masih banyak hal yang harus dipelajari.</p>
+                </article>
+
+                <article>
+                    <h3>Mengedit Foto/Video</h3>
+                    <p>Mampu menguasai perangkat lunak seperti dalam hal mengedit foto atau video meskipun kreativitas kurang.</p>
+                </article>
+
+                <article>
+                    <h3>Belajar Hal Baru</h3>
+                    <p>Memiliki minat yang tinggi dan cepat dalam mempelajari hal-hal baru di bidang teknologi</p>
+                </article>
+            </div>
+
+        </section>
+
+        <section id="kontak">
+            <h2>Hubungi Saya</h2>
+            <p>Anda dapat menghubungi saya melalui email <a href="mailto:qaharqdrn23@gmail.com">qaharqdrn23@gmail.com</a> atau menggunakan formulir di bawah ini:</p>
+
+            <div style="margin-top: 20px;">
+                <form action="/contact" method="POST">
+                    <div style="margin-bottom: 10px;">
+                        <label for="name" style="display:block; margin-bottom:5px;">Nama:</label>
+                        <input type="text" id="name" name="name" placeholder="Masukkan nama Anda..." required style="width: 100%; padding: 8px; box-sizing: border-box;">
+                    </div>
+                    <div style="margin-bottom: 10px;">
+                        <label for="message" style="display:block; margin-bottom:5px;">Pesan:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tulis pesan Anda..." required style="width: 100%; padding: 8px; box-sizing: border-box;"></textarea>
+                    </div>
+                    <button type="submit">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Qahar Qadrian</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
